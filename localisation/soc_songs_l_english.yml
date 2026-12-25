@@ -1,5 +1,7 @@
 ﻿l_english:
  #SONG NAMES - Added in Song's of a Conqueror by San Felipe
+ CHANNEL_music_arabian_tracks:0 "Arabian Tracks"
+ CHANNEL_music_turkish_tracks:0 "Turkish Tracks"
  ain_spaniyelischer_hoff_dantz:0 "Ain Spaniyelischer Hoff Dantz"
  o_rosa_bella:0 "O Rosa Bella"
  estampie:0 "Estampie"
@@ -702,7 +704,6 @@
  turkish_music_8:0 "Harem"
  turkish_music_9:0 "Twilight"
  #New Arabian Music by San Felipe
- arabian_nights:0 "Arabian Nights"
  the_sultans_palace:0 "Sultan's Palace"
  the_turks:0 "The Turks"
  arabian_winds:0 "Arabian Storm"

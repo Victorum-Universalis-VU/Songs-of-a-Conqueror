@@ -1,0 +1,189 @@
+music = {
+	name = "turkish_music_0"
+	file = "turkish_music_0.ogg"
+}
+
+music = {
+	name = "turkish_music_1"
+	file = "turkish_music_1.ogg"
+}
+
+music = {
+	name = "turkish_music_2"
+	file = "turkish_music_2.ogg"
+}
+
+music = {
+	name = "turkish_music_3"
+	file = "turkish_music_3.ogg"
+}
+
+music = {
+	name = "turkish_music_4"
+	file = "turkish_music_4.ogg"
+}
+
+music = {
+	name = "turkish_music_5"
+	file = "turkish_music_5.ogg"
+}
+
+music = {
+	name = "turkish_music_6"
+	file = "turkish_music_6.ogg"
+}
+
+music = {
+	name = "turkish_music_7"
+	file = "turkish_music_7.ogg"
+}
+
+music = {
+	name = "turkish_music_8"
+	file = "turkish_music_8.ogg"
+}
+
+music = {
+	name = "turkish_music_9"
+	file = "turkish_music_9.ogg"
+}
+
+music = {
+	name = "the_sultans_palace"
+	file = "the_sultans_palace.ogg"
+}
+
+music = {
+	name = "the_turks"
+	file = "the_turks.ogg"
+}
+
+music = {
+	name = "arabian_winds"
+	file = "arabian_winds.ogg"
+}
+
+music = {
+	name = "full_moon_night"
+	file = "full_moon_night.ogg"
+}
+
+music = {
+	name = "nile_queen"
+	file = "nile_queen.ogg"
+}
+
+music = {
+	name = "desert_throne"
+	file = "desert_throne.ogg"
+}
+
+music = {
+	name = "egyptian_scepter"
+	file = "egyptian_scepter.ogg"
+}
+
+music = {
+	name = "magic_palace"
+	file = "magic_palace.ogg"
+}
+
+music = {
+	name = "aladdin"
+	file = "aladdin.ogg"
+}
+
+music = {
+	name = "quicksand"
+	file = "quicksand.ogg"
+}
+
+music = {
+	name = "cobra_desert"
+	file = "cobra_desert.ogg"
+}
+
+music = {
+	name = "abandoned_city"
+	file = "abandoned_city.ogg"
+}
+
+music = {
+	name = "desert_mercenaries"
+	file = "desert_mercenaries.ogg"
+}
+
+music = {
+	name = "desert_nomad"
+	file = "desert_nomad.ogg"
+}
+
+music = {
+	name = "nomad_camp"
+	file = "nomad_camp.ogg"
+}
+
+music = {
+	name = "desert_sphinx"
+	file = "desert_sphinx.ogg"
+}
+
+music = {
+	name = "the_mummy"
+	file = "the_mummy.ogg"
+}
+
+music = {
+	name = "the_great_desert"
+	file = "the_great_desert.ogg"
+}
+
+music = {
+	name = "great_desert"
+	file = "great_desert.ogg"
+}
+
+music = {
+	name = "tomb_raiders"
+	file = "tomb_raiders.ogg"
+}
+
+music = {
+	name = "isis"
+	file = "isis.ogg"
+}
+
+music = {
+	name = "ya_sahra"
+	file = "ya_sahra.ogg"
+}
+
+music = {
+	name = "imhotep_the_high_priest"
+	file = "imhotep_the_high_priest.ogg"
+}
+
+music = {
+	name = "war_of_empires"
+	file = "war_of_empires.ogg"
+}
+
+music = {
+	name = "the_great_fortress"
+	file = "the_great_fortress.ogg"
+}
+
+music = {
+	name = "ancient_lamp"
+	file = "ancient_lamp.ogg"
+}
+
+music = {
+	name = "hual_hadi"
+	file = "hual_hadi.ogg"
+}
+
+music = {
+	name = "the_arrivals"
+	file = "the_arrivals.ogg"
+}

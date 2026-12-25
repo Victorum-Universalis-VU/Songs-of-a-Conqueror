@@ -1,20 +1,5 @@
 #Song's of a Conqueror
 song = {
-    name = "arabian_nights"
-    
-    chance = {
-        modifier = {
-            factor = 0
-            NOT = { religion_group = muslim }
-        }
-        modifier = {
-            factor = 2 
-            religion_group = muslim
-        }
-    }
-}
-
-song = {
     name = "the_sultans_palace"
     
     chance = {
